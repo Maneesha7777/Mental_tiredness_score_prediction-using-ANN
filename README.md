@@ -306,7 +306,7 @@ streamlit run app.py
 
 The application was deployed using **Streamlit Community Cloud**.
 
-🔗 **Live Application:** https://mentaltirednesscoreprediction-using-ann.streamlit.app/
+🔗 **Live Application:** [https://mentaltirednesscoreprediction-using-ann.streamlit.app/](https://mentaltirednessscoreprediction-using-ann.streamlit.app/)
 
 The deployment includes the Streamlit interface, trained ANN model, and saved preprocessing pipeline.
 

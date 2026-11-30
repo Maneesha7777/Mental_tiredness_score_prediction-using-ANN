@@ -6,7 +6,7 @@ MindTrack is a machine learning project that predicts an individual's mental tir
 
 The project focuses on building a regression model to estimate mental tiredness scores and deploying it through an interactive web application using Streamlit.
 
-🔗 **Live Application:** https://mentaltirednesscoreprediction-using-ann.streamlit.app/
+🔗 **Live Application:** [https://mentaltirednesscoreprediction-using-ann.streamlit.app/](https://mentaltirednessscoreprediction-using-ann.streamlit.app/)
 
 ---
 

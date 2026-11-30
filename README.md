@@ -259,7 +259,7 @@ The final trained model and preprocessing object were saved and integrated into 
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Maneesha7777/Mental_tiredness_score_prediction-using-ANN-.git
 ```
 
 ### 2. Navigate to the Project Folder
